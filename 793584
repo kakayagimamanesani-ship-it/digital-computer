@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Computer | Maintenance Informatique & Réseaux</title>
+  <meta name="description" content="Maintenance informatique, réseaux, télécommunications, Wi-Fi Zone, caméras de surveillance et centre de formation professionnelle." />
+  <style>
+    body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:#f4f6f9;color:#333}
+    header{background:linear-gradient(135deg,#0a3d62,#1e90ff);color:#fff;padding:25px}
+    header h1{margin:0;font-size:32px}
+    nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:15px}
+    nav a{color:#fff;text-decoration:none;font-weight:600}
+    section{padding:60px 20px;max-width:1200px;margin:auto}
+    h2{color:#0a3d62;margin-bottom:25px;font-size:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+    .card{background:#fff;padding:25px;border-radius:12px;box-shadow:0 6px 15px rgba(0,0,0,0.08)}
+    .card h3{margin-top:0;color:#1e90ff}
+    .cta{background:#1e90ff;color:#fff;padding:14px 22px;text-decoration:none;border-radius:6px;display:inline-block;margin:6px 4px;font-weight:600}
+    .cta.secondary{background:#0a3d62}
+    footer{background:#1e272e;color:#fff;padding:40px 20px;text-align:center}
+    footer a{color:#1e90ff;text-decoration:none}
+    .whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:16px 18px;border-radius:50%;text-decoration:none;font-weight:bold;box-shadow:0 4px 10px rgba(0,0,0,0.3)}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .hero img{width:100%;border-radius:16px}
+    .badge{background:#eaf2ff;color:#1e90ff;padding:6px 12px;border-radius:20px;font-size:13px;display:inline-block;margin-bottom:10px}
+    @media(max-width:768px){.hero{grid-template-columns:1fr}nav{justify-content:center}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Digital Computer</h1>
+  <p>Solutions informatiques & réseaux fiables</p>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#services">Services</a>
+    <a href="#formations">Formations</a>
+    <a href="#centre">Centre de formation</a>
+    <a href="#devis">Devis</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="accueil">
+  <div class="hero">
+    <div>
+      <span class="badge">Maintenance • Réseaux • Formation</span>
+      <h2>Votre partenaire IT de confiance</h2>
+      <p>Digital Computer accompagne particuliers et entreprises dans la maintenance informatique, les réseaux, la sécurité et la formation professionnelle.</p>
+      <a class="cta" href="#contact">Nous contacter</a>
+      <a class="cta secondary" href="#devis">Demander un devis</a>
+      <a class="cta" href="#formations">Voir nos formations</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1581091870627-3cdb7c7ef4c2" alt="Technicien informatique">
+  </div>
+</section>
+
+<section id="services">
+  <h2>Nos Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Maintenance informatique</h3><p>PC, imprimantes, logiciels, Windows, assistance et dépannage.</p></div>
+    <div class="card"><h3>Réseaux & Télécommunications</h3><p>LAN, Wi-Fi, Point à Point, fibre optique, routeurs MikroTik.</p></div>
+    <div class="card"><h3>Caméras de surveillance</h3><p>Installation IP et analogique, configuration et maintenance.</p></div>
+    <div class="card"><h3>Wi-Fi Zone / Hotspot</h3><p>Portail captif, tickets, gestion des utilisateurs.</p></div>
+  </div>
+</section>
+
+<section id="formations">
+  <h2>Formations disponibles</h2>
+  <div class="grid">
+    <div class="card"><h3>Bureautique</h3><p>Word, Excel, PowerPoint</p><p><strong>Durée :</strong> 1 à 3 mois<br><strong>Niveau :</strong> Débutant à avancé</p><a class="cta" href="https://wa.me/22793118413?text=Inscription%20formation%20Bureautique">S'inscrire</a></div>
+    <div class="card"><h3>Maintenance informatique</h3><p>Diagnostic, réparation PC, logiciels</p><p><strong>Durée :</strong> 2 mois<br><strong>Niveau :</strong> Intermédiaire</p><a class="cta" href="https://wa.me/22793118413?text=Inscription%20formation%20Maintenance%20informatique">S'inscrire</a></div>
+    <div class="card"><h3>Réseaux informatiques</h3><p>Câblage, Wi‑Fi, MikroTik, antennes</p><p><strong>Durée :</strong> 2 mois<br><strong>Niveau :</strong> Intermédiaire</p><a class="cta" href="https://wa.me/22793118413?text=Inscription%20formation%20Réseaux">S'inscrire</a></div>
+    <div class="card"><h3>Caméras de surveillance</h3><p>Installation pratique terrain</p><p><strong>Durée :</strong> 1 mois<br><strong>Niveau :</strong> Débutant</p><a class="cta" href="https://wa.me/22793118413?text=Inscription%20formation%20Caméras">S'inscrire</a></div>
+    <div class="card"><h3>Wi‑Fi Zone / Hotspot</h3><p>Configuration complète</p><p><strong>Durée :</strong> 1 mois<br><strong>Niveau :</strong> Avancé</p><a class="cta" href="https://wa.me/22793118413?text=Inscription%20formation%20WiFi%20Zone">S'inscrire</a></div>
+  </div>
+</section>
+
+<section id="centre">
+  <h2>Centre de formation</h2>
+  <p>Nous proposons des formations pratiques orientées terrain avec attestations de fin de formation.</p>
+  <ul>
+    <li>Planning flexible (jour / soir)</li>
+    <li>Formateurs expérimentés</li>
+    <li>Travaux pratiques réels</li>
+  </ul>
+</section>
+
+<section id="devis">
+  <h2>Demande de devis</h2>
+  <form>
+    <input type="text" placeholder="Nom et prénom" required><br><br>
+    <input type="tel" placeholder="Téléphone" required><br><br>
+    <select required>
+      <option value="">Type de service</option>
+      <option>Maintenance informatique</option>
+      <option>Réseaux / Wi‑Fi</option>
+      <option>Caméras de surveillance</option>
+      <option>Wi‑Fi Zone</option>
+    </select><br><br>
+    <textarea placeholder="Décrivez votre besoin"></textarea><br><br>
+    <button class="cta" type="submit">Envoyer la demande</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><strong>Téléphone / WhatsApp :</strong> 93118413 / 91644034</p>
+  <p><strong>Email :</strong> sanikaka88@gmail.com</p>
+  <p><strong>Adresse :</strong> Banifandou 2, Marché Albarka</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Digital Computer – Maintenance informatique, réseaux & formations</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/22791644034" target="_blank">WA</a>
+
+</body>
+</html>
+
+  
